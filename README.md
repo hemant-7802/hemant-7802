@@ -1,7 +1,8 @@
 <div align="center">
 
 # Hi there, I'm Hemant Bhargav 👋
-### MCA Student in AI & Data Science | Python & Data Analysis Enthusiast
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=MCA+in+AI+%26+Data+Science+%F0%9F%8E%93;Working+on+Student-Performance-Analyzer+%F0%9F%90%8D;Exploring+Data+Analysis+%26+Machine+Learning+%F0%9F%A4%96)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemant-bhargav-39b755440/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hsharma9667@gmail.com)
@@ -53,5 +54,11 @@
 <div align="center">
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=hemant-7802&theme=tokyonight&hide_border=true)
+
+</div>
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:1e1b4b&height=100&section=footer)
 
 </div>
