@@ -4,6 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=MCA+in+AI+%26+Data+Science+%F0%9F%8E%93;Working+on+Student-Performance-Analyzer+%F0%9F%90%8D;Exploring+Data+Analysis+%26+Machine+Learning+%F0%9F%A4%96)](https://git.io/typing-svg)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-1kxh.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemant-bhargav-39b755440/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hsharma9667@gmail.com)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-8954-3868)
@@ -17,6 +18,7 @@
 - 🔭 Currently working on **[Student-Performance-Analyzer](https://github.com/hemant-7802/Student-Performance-Analyzer)** using **Python**
 - 🌱 Exploring **Data Analysis**, **Machine Learning**, and modern software development
 - 🤝 Open to collaborating on **AI/DS, Python, and web projects**
+- 🌐 Check out my portfolio: **[my-portfolio-1kxh.onrender.com](https://my-portfolio-1kxh.onrender.com)**
 - 📫 Reach me at **hsharma9667@gmail.com**
 
 ---
