@@ -18,7 +18,7 @@
 - 🔭 Currently working on **[Student-Performance-Analyzer](https://github.com/hemant-7802/Student-Performance-Analyzer)** using **Python**
 - 🌱 Exploring **Data Analysis**, **Machine Learning**, and modern software development
 - 🤝 Open to collaborating on **AI/DS, Python, and web projects**
-- 🌐 Check out my portfolio: **[my-portfolio-1kxh.onrender.com](https://my-portfolio-1kxh.onrender.com)**
+- 🌐 My portfolio is live at **[my-portfolio-1kxh.onrender.com](https://my-portfolio-1kxh.onrender.com)**, where you can directly contact me through email.
 - 📫 Reach me at **hsharma9667@gmail.com**
 
 ---
